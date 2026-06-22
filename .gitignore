@@ -1,0 +1,14 @@
+# Artefacts de build CMake
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Binaires compilés
+*.exe
+*.o
+*.obj
+
+# Config IDE
+.idea/
+.vscode/
+.claude/
